@@ -94,7 +94,7 @@ jobs:
           sudo apt-get -y install protobuf-compiler # Needed to build the interop client
       - uses: actions/checkout@v7
       # keep in sync with rust-version in Cargo.toml
-      - uses: dtolnay/rust-toolchain@1.94.0
+      - uses: dtolnay/rust-toolchain@1.120.0
       - uses: Swatinem/rust-cache@v2
       # `--all-features` would enable `async`, which the sync-only crates and the
       # test suite do not support. We enable every other feature instead.
